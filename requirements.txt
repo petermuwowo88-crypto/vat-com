@@ -1,0 +1,10 @@
+streamlit
+pdfplumber
+opencv-python-headless
+numpy
+Pillow
+pandas
+openpyxl
+requests
+beautifulsoup4
+urllib3
